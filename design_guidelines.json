@@ -1,0 +1,153 @@
+{
+  "identity": {
+    "name": "SMCMS - Smart Municipal Complaint Management System",
+    "persona": "E1 - The Anti-AI Designer",
+    "tone": "Civic Modernism: Professional, Transparent, Efficient, yet Approachable.",
+    "emotional_archetype": "Swiss & High-Contrast (Authority/Clarity) mixed with Organic (Community/Growth)",
+    "design_principles": [
+      "Fusion over Imitation: Mix Government Authority with Consumer App Ease.",
+      "Content is King: The complaint status is the hero. Don't hide it.",
+      "Zoom In: Use large, bold typography for status updates and department names.",
+      "Negative Space: Don't cram the dashboard. Let data breathe.",
+      "Contrast: High contrast for accessibility (WCAG AA+) is non-negotiable."
+    ]
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "700", "800"],
+      "usage": "All page titles, section headers, and major metrics.",
+      "instructions": "Use tight tracking (tracking-tight) for all headings above 24px."
+    },
+    "body": {
+      "family": "Public Sans, sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Paragraphs, form labels, data tables.",
+      "instructions": "Public Sans is optimized for interface legibility. Use it for everything that isn't a headline."
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "usage": "Ticket IDs, timestamps, and status codes."
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Civic Blue",
+        "hex": "#1e3a8a",
+        "tailwind": "blue-900",
+        "usage": "Primary actions, header backgrounds, active states."
+      },
+      "secondary": {
+        "name": "Sanitation Emerald",
+        "hex": "#059669",
+        "tailwind": "emerald-600",
+        "usage": "Success states, 'Fixed' status, Sanitation department branding."
+      },
+      "accent": {
+        "name": "Alert Orange",
+        "hex": "#ea580c",
+        "tailwind": "orange-600",
+        "usage": "Warnings, 'In Progress' status, Road department branding."
+      },
+      "neutral": {
+        "name": "Bureaucratic Stone",
+        "hex": "#f8fafc",
+        "tailwind": "slate-50",
+        "usage": "Page backgrounds. NEVER use pure white #ffffff for main backgrounds."
+      },
+      "text": {
+        "primary": "#0f172a",
+        "secondary": "#475569",
+        "muted": "#94a3b8"
+      }
+    },
+    "department_colors": {
+      "Road": "bg-orange-100 text-orange-800 border-orange-200",
+      "Electrical": "bg-yellow-100 text-yellow-800 border-yellow-200",
+      "Sanitation": "bg-emerald-100 text-emerald-800 border-emerald-200",
+      "Drainage": "bg-blue-100 text-blue-800 border-blue-200"
+    },
+    "gradients": {
+      "forbidden": "Do not use full-screen gradients.",
+      "allowed": "Subtle mesh gradients allowed ONLY on the Login/Landing page hero section."
+    }
+  },
+  "layout_strategies": {
+    "citizen_dashboard": {
+      "grid_type": "Mode A: The Tetris Grid",
+      "description": "Asymmetrical layout. 'My Active Complaints' takes prominence (Hero). 'New Complaint' is a bold action block.",
+      "spacing": "Generous. Use gap-6 or gap-8."
+    },
+    "admin_dashboard": {
+      "grid_type": "Mode B: The Control Room",
+      "description": "Dense, data-heavy. Use tables with sticky headers. 4-column grid for metrics at the top.",
+      "spacing": "Tight. Use gap-4."
+    },
+    "container": {
+      "max_width": "max-w-7xl",
+      "padding": "px-4 sm:px-6 lg:px-8",
+      "alignment": "mx-auto"
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "The Tracing Beam",
+      "description": "Clean white cards with a subtle border. On hover, a glow effect traces the border.",
+      "classes": "bg-white border border-slate-200 shadow-sm hover:shadow-md transition-all duration-300"
+    },
+    "buttons": {
+      "primary": "bg-slate-900 text-white hover:bg-slate-800 rounded-lg px-6 py-3 font-medium shadow-lg shadow-slate-900/20 transition-transform active:scale-95",
+      "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 rounded-lg px-6 py-3 font-medium transition-colors",
+      "ghost": "text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-lg px-4 py-2 transition-colors"
+    },
+    "inputs": {
+      "style": "Minimalist but chunky.",
+      "classes": "h-12 bg-slate-50 border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 rounded-lg transition-all"
+    },
+    "chatbot": {
+      "style": "Glassmorphism",
+      "position": "Fixed bottom-right or embedded in Complaint Detail.",
+      "classes": "backdrop-blur-xl bg-white/80 border border-white/20 shadow-2xl rounded-2xl"
+    },
+    "status_pills": {
+      "style": "Neumorphic (Soft)",
+      "classes": "px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider"
+    }
+  },
+  "visual_assets": {
+    "images": {
+      "road_dept": "https://images.unsplash.com/photo-1762438440845-f55f9d307704?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3MjQyMTd8MHwxfHNlYXJjaHwxfHxyb2FkJTIwcmVwYWlyJTIwd29ya2VyJTIwc2FmZXR5JTIwdmVzdHxlbnwwfHx8fDE3NjQ0MzgxMjJ8MA&ixlib=rb-4.1.0&q=85",
+      "electrical_dept": "https://images.unsplash.com/photo-1741418570708-498ebc098b96?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwxfHxlbGVjdHJpY2lhbiUyMGZpeGluZyUyMHN0cmVldCUyMGxpZ2h0fGVufDB8fHx8MTc2NDQzODEyNHww&ixlib=rb-4.1.0&q=85",
+      "sanitation_dept": "https://images.unsplash.com/photo-1762805543729-361d38e78a37?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwyfHxnYXJiYWdlJTIwdHJ1Y2slMjBzYW5pdGF0aW9uJTIwd29ya2VyfGVufDB8fHx8MTc2NDQzODEyNnww&ixlib=rb-4.1.0&q=85",
+      "drainage_dept": "https://images.unsplash.com/photo-1639335875048-a14e75abc083?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHxzdG9ybSUyMGRyYWluJTIwbWFpbnRlbmFuY2UlMjB3b3JrZXJ8ZW58MHx8fHwxNzY0NDM4MTI3fDA&ixlib=rb-4.1.0&q=85",
+      "login_hero": "https://images.unsplash.com/photo-1722109998528-68b676296be7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBjaXR5JTIwcGFyayUyMGhhcHB5JTIwY2l0aXplbnN8ZW58MHx8fHwxNzY0NDM4MTI5fDA&ixlib=rb-4.1.0&q=85",
+      "placeholder_user": "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&auto=format&fit=crop&q=60"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "instructions": "Use Lucide icons for all UI elements. Ensure stroke width is consistent (usually 1.5px or 2px)."
+    }
+  },
+  "motion": {
+    "transitions": "transition-all duration-200 ease-in-out",
+    "hover_effects": "hover:-translate-y-1 hover:shadow-lg",
+    "page_transition": "initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 0.3 }}"
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets WCAG AA standards. Use slate-600 or darker on slate-50 backgrounds.",
+    "focus_states": "focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 outline-none",
+    "aria": "All interactive elements must have aria-labels if no text is present."
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Do not center align the app container.",
+    "Use 'sonner' for toast notifications.",
+    "Use 'lucide-react' for icons.",
+    "All interactive elements MUST include a data-testid attribute.",
+    "Avoid 'AI slop' - generic, centered, low-contrast designs.",
+    "Use 2-3x more spacing than typical designs.",
+    "Components must use named exports.",
+    "Pages must use default exports."
+  ]
+}
