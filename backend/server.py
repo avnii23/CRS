@@ -545,8 +545,8 @@ async def get_stats(current_user: dict = Depends(get_current_user)):
         "by_department": dept_stats
     }
 
-# Include the router in the main app
-app.include_router(api_router)
+# Include the router in the main app with /api prefix
+app.include_router(api_router, prefix="/api")
 
 app.add_middleware(
     CORSMiddleware,
