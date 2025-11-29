@@ -40,7 +40,7 @@ EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY', '')
 app = FastAPI()
 
 # Create a router with the /api prefix
-api_router = APIRouter(prefix="/api")
+api_router = APIRouter()
 
 # Department mappings
 DEPARTMENTS = ["Road", "Electrical", "Sanitation", "Drainage"]
