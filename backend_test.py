@@ -213,7 +213,8 @@ class SMCMSAPITester:
             200,
             data=form_data_with_image,
             files=files,
-            headers=headers
+            headers=headers,
+            form_data=True
         )
         
         if success and 'id' in response:
